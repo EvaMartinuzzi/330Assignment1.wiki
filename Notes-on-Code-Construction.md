@@ -1,7 +1,7 @@
 Each File has two variables attatched to it once a search/sort is executed
 
      ifAppears (bool):  if the desired keyword or character appears, this is marked true
-     numAppearances (int): if ifAppears==true, store the number of times it appears in the file
+     numAppearances (int): if ifAppears==true, store the number of times it appears in file
 
 If user has a folder of text files and wants to sort by files containing special characters, execution is as follows:
 
