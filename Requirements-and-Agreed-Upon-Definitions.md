@@ -1,19 +1,17 @@
-1. Be able to report of all notes containing one or more mentions
+1. Be able to report all notes containing one or more words beginning with @
   		
-                list all notes with a special character (#@!^)
-2. Be able to generate a report of all notes, organized by mention
+2. Be able to report all notes organized by word beginning with @ (alphabetically?)
   		
-                list notes by special character(#@!^), most number of special characters at top
-3. Be able to generate a report of all keywords
+3. Be able to report all frequently used words
   		
-                list all keywords (if possible by most recent search or # of times searched)
-4. Be able to generate a report of all notes, organized by keyword
+4. Be able to report all notes organized by their frequently used words
   		
-                search by if it contains "cat"
-5. Be able to report notes by mention/keywords selectively
-  		
-                list by exactly what you type in (just #cat or @cat or cat)
+5. Be able to report all notes that contain a searched frequently used word or @
+  		          
 6. Report of all notes in topological order
-            	
-                list generated from highest number of recurrences in note to lowest
-            	(5 mentions of cat in a note appears before 3 mentions of cat in a note)
+
+! is unique to one note
+^ references another note by their ! identifier
+@ mentions a person
+# is a topic
+keywords are common words in a note
