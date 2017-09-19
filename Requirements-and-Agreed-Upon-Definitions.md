@@ -11,7 +11,11 @@
 6. Report of all notes in topological order
 
 ! is unique to one note
+
 ^ references another note by their ! identifier
+
 @ mentions a person
+
 # is a topic
+
 keywords are common words in a note
