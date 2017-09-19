@@ -16,6 +16,6 @@
 
 @ mentions a person
 
-# is a topic
+_#_ is a topic
 
 keywords are common words in a note
