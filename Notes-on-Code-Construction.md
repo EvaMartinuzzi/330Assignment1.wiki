@@ -1,4 +1,19 @@
-Each File has two variables attatched to it once a search/sort is executed
+Code was committed almost daily, with a strong focus on satisfying each requirement while also maintaining documentation
+
+Timeline
+     
+     Days 1-4:   Planning, thinking, discussing how the code should look
+     
+     Days 5-9:   Getting a sort of skeleton code going
+    
+     Day 10:     Received answers on many requirements
+     
+     Days 11-14: Finished code
+
+
+Original Notes:
+
+Each File has two variables attached to it once a search/sort is executed
 
      ifAppears (bool):  if the desired keyword or character appears, this is marked true
      numAppearances (int): if ifAppears==true, store the number of times it appears in file
