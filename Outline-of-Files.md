@@ -1,7 +1,7 @@
-Interface File - asks user for path to folder of files, asks them what they would like to search/how they want to sort
+Main.java:  Provides user with options of how they would like to sort/search notes, directs them to Search.java
 
-File Handler File - opens folder and stores each of the .txt files in a map
+Search.java:  has an if statement for every requirement.  After request is finished, user is returned to Main.java
 
-Map File - stores in memory the titles as key and contents as value
+Notes.java:  contains the core functionality.  While some functionality/Interfacing is contained in the other two files, without Notes.java there is no output.
 
-Search/Sort File - searches and sorts file
+Too-Many-Cats:  contains our test .txt files
